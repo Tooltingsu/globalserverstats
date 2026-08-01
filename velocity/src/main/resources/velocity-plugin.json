@@ -1,0 +1,7 @@
+{
+  "id": "globalserverstats",
+  "name": "GlobalServerStats",
+  "version": "${version}",
+  "main": "com.codex.globalstats.velocity.GlobalStatsVelocityPlugin",
+  "authors": ["Codex"]
+}

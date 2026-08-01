@@ -1,0 +1,6 @@
+name: GlobalServerStats
+main: com.codex.globalstats.paper.GlobalStatsPaperPlugin
+version: ${version}
+api-version: '1.21'
+author: Codex
+description: Collects Paper backend stats and displays the global stats hologram wall.

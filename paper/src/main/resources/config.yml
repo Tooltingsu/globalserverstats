@@ -1,0 +1,33 @@
+server-id: "paper-lobby"
+proxy-url: "http://127.0.0.1:25765"
+token: "change-me"
+request-timeout-millis: 3000
+flush-interval-ticks: 100
+
+movement:
+  enabled: true
+  count-spectator: false
+  count-vehicles: false
+  max-distance-per-event: 32.0
+
+vanilla-import:
+  enabled: true
+  marker-file: "vanilla-import.done"
+  # Leave empty to scan every loaded world's stats directory automatically.
+  # If your server stores stats somewhere custom, put stats directories here, for example:
+  # stats-directories:
+  #   - "world/stats"
+  stats-directories: []
+
+hologram:
+  enabled: true
+  world: "world"
+  x: 0.5
+  y: 80.0
+  z: 0.5
+  facing: "south"
+  column-spacing: 2.4
+  rotation-seconds: 8
+  refresh-seconds: 5
+  line-width: 220
+  marker-tag: "global_stats_wall"

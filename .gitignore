@@ -1,0 +1,6 @@
+.gradle/
+build/
+manual-*/
+final-*/
+*-check/
+manual-fabric-latest-classes.txt
